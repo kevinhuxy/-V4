@@ -1,0 +1,35 @@
+{
+  "event_window_minutes": 10,
+  "defect_7d_count_threshold": 3,
+  "defect_30d_count_threshold": 10,
+  "defect_30d_duration_threshold_seconds": 7200,
+  "area_7d_count_threshold": 20,
+  "short_recover_seconds": 600,
+  "health": {
+    "base_score": 100,
+    "fault_30d_deduction": 1.5,
+    "duration_hour_deduction": 2,
+    "repeat_fault_deduction": 8,
+    "serious_event_deduction": 8,
+    "medium_event_deduction": 4,
+    "stable_7d_bonus": 5
+  },
+  "priority": {
+    "level_weight": {
+      "严重": 40,
+      "较重": 25,
+      "一般": 10
+    },
+    "affected_weight": 2,
+    "duration_hour_weight": 4,
+    "repeat_30d_weight": 1.5,
+    "root_cause_bonus": 20,
+    "regovernance_bonus": 15
+  },
+  "exports": {
+    "export_full_ip": true,
+    "mask_ip_in_leadership_view": true,
+    "result_package_keep_count": 20,
+    "max_active_event_hours": 720
+  }
+}

@@ -1,0 +1,4791 @@
+{
+  "generate_time": "2026-07-15 09:00:53",
+  "events": [
+    {
+      "event_id": "evt_91c12f362fa99b65",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白528-96",
+      "root_device_ip": "11.10.13.145",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 15:31:31",
+      "recover_time": "2026-07-03 15:32:04",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白528-96"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白528-96"
+      ],
+      "source_alarm_keys": [
+        "inc_0ed09af8c8560080"
+      ],
+      "incident_ids": [
+        "inc_0ed09af8c8560080"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_84a0c3c4be865769",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "过滤间视频2",
+      "root_device_ip": "11.10.13.196",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 15:24:31",
+      "recover_time": "2026-07-03 15:25:03",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "过滤间视频2"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_过滤间视频2"
+      ],
+      "source_alarm_keys": [
+        "inc_69f4fa19df47e5eb"
+      ],
+      "incident_ids": [
+        "inc_69f4fa19df47e5eb"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_f85016a78e7ba05e",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "阀组间1",
+      "root_device_ip": "11.10.13.193",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 15:02:20",
+      "recover_time": "2026-07-03 15:02:52",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "阀组间1"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_阀组间1"
+      ],
+      "source_alarm_keys": [
+        "inc_89402d2262b5caf0"
+      ],
+      "incident_ids": [
+        "inc_89402d2262b5caf0"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_27166841d0f02dd0",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平17-19",
+      "root_device_ip": "11.10.18.132",
+      "root_device_type": "camera",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 15:00:43",
+      "recover_time": "2026-07-03 15:01:15",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平17-19"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈平17-19"
+      ],
+      "source_alarm_keys": [
+        "inc_5b1016e06ef21618"
+      ],
+      "incident_ids": [
+        "inc_5b1016e06ef21618"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_1d3d32a17eae183d",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白268-05",
+      "root_device_ip": "11.10.13.144",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 14:59:38",
+      "recover_time": "2026-07-03 15:00:10",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白268-05"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白268-05"
+      ],
+      "source_alarm_keys": [
+        "inc_ad4812b7599fdfc4"
+      ],
+      "incident_ids": [
+        "inc_ad4812b7599fdfc4"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_10e68c9ef2a676e2",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增站大门",
+      "root_device_ip": "11.10.14.19",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 14:59:06",
+      "recover_time": "2026-07-03 16:15:36",
+      "duration_seconds": 4590,
+      "duration_text": "1小时16分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增站大门"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增站大门"
+      ],
+      "source_alarm_keys": [
+        "inc_fe603aeec6fd290b"
+      ],
+      "incident_ids": [
+        "inc_fe603aeec6fd290b"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_0d6349bbc239ee07",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白268-05",
+      "root_device_ip": "11.10.13.144",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 14:47:13",
+      "recover_time": "2026-07-03 14:47:45",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白268-05"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白268-05"
+      ],
+      "source_alarm_keys": [
+        "inc_8f690baf754e032c"
+      ],
+      "incident_ids": [
+        "inc_8f690baf754e032c"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_0930a7160f11eea3",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白276-01井场",
+      "root_device_ip": "11.10.12.110",
+      "root_device_type": "rtu",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 14:43:26",
+      "recover_time": "2026-07-03 14:43:59",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白276-01井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白276-01井场"
+      ],
+      "source_alarm_keys": [
+        "inc_7370f7ac361c5670"
+      ],
+      "incident_ids": [
+        "inc_7370f7ac361c5670"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_1d9c98f24f9bcbae",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白268-05",
+      "root_device_ip": "11.10.13.144",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 14:38:03",
+      "recover_time": "2026-07-03 14:38:35",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白268-05"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白268-05"
+      ],
+      "source_alarm_keys": [
+        "inc_c58aeadbe0663e52"
+      ],
+      "incident_ids": [
+        "inc_c58aeadbe0663e52"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_097e7813c158147d",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "山175井口",
+      "root_device_ip": "11.10.12.99",
+      "root_device_type": "camera",
+      "area": "午一增",
+      "level1": "白271井区",
+      "level2": "午一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 14:29:24",
+      "recover_time": "2026-07-03 14:29:56",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "山175井口"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_山175井口"
+      ],
+      "source_alarm_keys": [
+        "inc_902d95de947c5850"
+      ],
+      "incident_ids": [
+        "inc_902d95de947c5850"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_241649fafbeae0f7",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平18-24",
+      "root_device_ip": "11.10.18.126",
+      "root_device_type": "camera",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 14:04:32",
+      "recover_time": "2026-07-03 14:05:04",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平18-24"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈平18-24"
+      ],
+      "source_alarm_keys": [
+        "inc_6fc10ee06e871bcd"
+      ],
+      "incident_ids": [
+        "inc_6fc10ee06e871bcd"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_52ce8b22f2eb5899",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平18-24井场",
+      "root_device_ip": "11.10.18.154",
+      "root_device_type": "rtu",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 14:00:45",
+      "recover_time": "2026-07-03 14:01:18",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平18-24井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_陈平18-24井场"
+      ],
+      "source_alarm_keys": [
+        "inc_fdabbd1288ff6a4e"
+      ],
+      "incident_ids": [
+        "inc_fdabbd1288ff6a4e"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_080f992978503aa4",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白529井场",
+      "root_device_ip": "11.10.12.83",
+      "root_device_type": "rtu",
+      "area": "午十一增",
+      "level1": "白271井区",
+      "level2": "午十一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 13:56:58",
+      "recover_time": "2026-07-03 13:57:31",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白529井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白529井场"
+      ],
+      "source_alarm_keys": [
+        "inc_f4ce3a216e85fb21"
+      ],
+      "incident_ids": [
+        "inc_f4ce3a216e85fb21"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_a26ee10cb89e2f42",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "庆二接安全通道",
+      "root_device_ip": "11.10.13.90",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 13:55:21",
+      "recover_time": "2026-07-03 13:55:54",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "庆二接安全通道"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_庆二接安全通道"
+      ],
+      "source_alarm_keys": [
+        "inc_120b0b12726901ab"
+      ],
+      "incident_ids": [
+        "inc_120b0b12726901ab"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_13782c25fadb5769",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白529井场",
+      "root_device_ip": "11.10.12.83",
+      "root_device_type": "rtu",
+      "area": "午十一增",
+      "level1": "白271井区",
+      "level2": "午十一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 13:48:52",
+      "recover_time": "2026-07-03 13:49:24",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白529井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白529井场"
+      ],
+      "source_alarm_keys": [
+        "inc_32b1865a00c4b392"
+      ],
+      "incident_ids": [
+        "inc_32b1865a00c4b392"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_1d706a823e9d4588",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "注水泵房视频3",
+      "root_device_ip": "11.10.13.195",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 13:42:23",
+      "recover_time": "2026-07-03 13:42:55",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "注水泵房视频3"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_注水泵房视频3"
+      ],
+      "source_alarm_keys": [
+        "inc_f17aff2b254dceb0"
+      ],
+      "incident_ids": [
+        "inc_f17aff2b254dceb0"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_e188ffd784f1f935",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "过滤间视频2",
+      "root_device_ip": "11.10.13.196",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 13:33:11",
+      "recover_time": "2026-07-03 13:33:44",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "过滤间视频2"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_过滤间视频2"
+      ],
+      "source_alarm_keys": [
+        "inc_05ba2b3122aec2a2"
+      ],
+      "incident_ids": [
+        "inc_05ba2b3122aec2a2"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_afaf9e4000e4b70b",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午139油泥暂存点主杆",
+      "root_device_ip": "11.10.15.150",
+      "root_device_type": "camera",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 13:24:33",
+      "recover_time": "2026-07-03 13:25:05",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午139油泥暂存点主杆"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午139油泥暂存点主杆"
+      ],
+      "source_alarm_keys": [
+        "inc_10fbc9c0020e50f8"
+      ],
+      "incident_ids": [
+        "inc_10fbc9c0020e50f8"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_12a20fc6e797ab1b",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增站大门",
+      "root_device_ip": "11.10.14.19",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 13:14:49",
+      "recover_time": "2026-07-03 13:48:19",
+      "duration_seconds": 2010,
+      "duration_text": "33分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增站大门"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增站大门"
+      ],
+      "source_alarm_keys": [
+        "inc_b63783ab080a2ab5"
+      ],
+      "incident_ids": [
+        "inc_b63783ab080a2ab5"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_38fb0534739a6ea3",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "关加48-2032井场",
+      "root_device_ip": "11.10.12.78",
+      "root_device_type": "rtu",
+      "area": "午一增",
+      "level1": "白271井区",
+      "level2": "午一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 13:08:51",
+      "recover_time": "2026-07-03 13:09:24",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "关加48-2032井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_关加48-2032井场"
+      ],
+      "source_alarm_keys": [
+        "inc_7004626e1d74af34"
+      ],
+      "incident_ids": [
+        "inc_7004626e1d74af34"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_7b0dd18a57c14969",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午139油泥暂存点主杆",
+      "root_device_ip": "11.10.15.150",
+      "root_device_type": "camera",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 13:02:55",
+      "recover_time": "2026-07-03 13:03:27",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午139油泥暂存点主杆"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午139油泥暂存点主杆"
+      ],
+      "source_alarm_keys": [
+        "inc_e5e17d6a2983921a"
+      ],
+      "incident_ids": [
+        "inc_e5e17d6a2983921a"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_708154d756a28b34",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平18-24井场",
+      "root_device_ip": "11.10.18.154",
+      "root_device_type": "rtu",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 13:00:46",
+      "recover_time": "2026-07-03 13:01:18",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平18-24井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_陈平18-24井场"
+      ],
+      "source_alarm_keys": [
+        "inc_0ebf6057c2267901"
+      ],
+      "incident_ids": [
+        "inc_0ebf6057c2267901"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_c9133ab3331c8feb",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈八增总机关",
+      "root_device_ip": "11.10.19.108",
+      "root_device_type": "camera",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈八增交换机",
+      "start_time": "2026-07-03 12:56:26",
+      "recover_time": "2026-07-03 12:56:59",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈八增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈八增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_5a8e6570f807e1ad"
+      ],
+      "incident_ids": [
+        "inc_5a8e6570f807e1ad"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_03e8816fbd566865",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白平1大罐",
+      "root_device_ip": "11.10.13.44",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 12:51:02",
+      "recover_time": "2026-07-03 12:51:34",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白平1大罐"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白平1大罐"
+      ],
+      "source_alarm_keys": [
+        "inc_e43cd0b2025fa3a8"
+      ],
+      "incident_ids": [
+        "inc_e43cd0b2025fa3a8"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_f824435caeef91ac",
+      "event_type": "上级支路事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "庆二接交换机",
+      "root_device_ip": "11.10.13.1",
+      "root_device_type": "switch",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 12:40:13",
+      "recover_time": "2026-07-03 12:43:27",
+      "duration_seconds": 194,
+      "duration_text": "3分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "注水泵房视频1",
+        "注水泵房视频3"
+      ],
+      "affected_count": 2,
+      "offline_count": 2,
+      "raw_alarm_count": 2,
+      "probable_cause": "同一父交换机下多设备集中异常",
+      "recommended_action": "检查支路交换机、供电及通信链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_注水泵房视频1",
+        "视频设备离线_注水泵房视频3"
+      ],
+      "source_alarm_keys": [
+        "inc_6f0717fe897fe95d",
+        "inc_baf396235fbe3294"
+      ],
+      "incident_ids": [
+        "inc_6f0717fe897fe95d",
+        "inc_baf396235fbe3294"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_a53d850859e2ae56",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平18-24井场",
+      "root_device_ip": "11.10.18.154",
+      "root_device_type": "rtu",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 12:38:03",
+      "recover_time": "2026-07-03 12:38:35",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平18-24井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_陈平18-24井场"
+      ],
+      "source_alarm_keys": [
+        "inc_da7079da102a2aed"
+      ],
+      "incident_ids": [
+        "inc_da7079da102a2aed"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_50ec0d91b970777d",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "卸油台泵房",
+      "root_device_ip": "11.10.16.135",
+      "root_device_type": "camera",
+      "area": "卸油台",
+      "level1": "庆一接中心站",
+      "level2": "卸油台",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 12:34:49",
+      "recover_time": "2026-07-03 12:35:21",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "卸油台泵房"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_卸油台泵房"
+      ],
+      "source_alarm_keys": [
+        "inc_a6219085f5535f43"
+      ],
+      "incident_ids": [
+        "inc_a6219085f5535f43"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_3593370100202702",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增站大门",
+      "root_device_ip": "11.10.14.19",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 12:34:49",
+      "recover_time": "2026-07-03 12:35:21",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增站大门"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增站大门"
+      ],
+      "source_alarm_keys": [
+        "inc_a42c0d42bf7a13b3"
+      ],
+      "incident_ids": [
+        "inc_a42c0d42bf7a13b3"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_af494264d3a49944",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增站大门",
+      "root_device_ip": "11.10.14.19",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 12:14:49",
+      "recover_time": "2026-07-03 12:16:59",
+      "duration_seconds": 130,
+      "duration_text": "2分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增站大门"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增站大门"
+      ],
+      "source_alarm_keys": [
+        "inc_10176a2efea3207e"
+      ],
+      "incident_ids": [
+        "inc_10176a2efea3207e"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_370c50127f19ccfe",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白529井场",
+      "root_device_ip": "11.10.12.83",
+      "root_device_type": "rtu",
+      "area": "午十一增",
+      "level1": "白271井区",
+      "level2": "午十一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 12:14:17",
+      "recover_time": "2026-07-03 12:14:49",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白529井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白529井场"
+      ],
+      "source_alarm_keys": [
+        "inc_fcf82ee683b0fd44"
+      ],
+      "incident_ids": [
+        "inc_fcf82ee683b0fd44"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_4c7b57f6dda73508",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白269-02井场",
+      "root_device_ip": "11.10.13.133",
+      "root_device_type": "rtu",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 12:11:33",
+      "recover_time": "2026-07-03 12:20:13",
+      "duration_seconds": 520,
+      "duration_text": "8分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白269-02井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白269-02井场"
+      ],
+      "source_alarm_keys": [
+        "inc_212ab7a370fd46f2"
+      ],
+      "incident_ids": [
+        "inc_212ab7a370fd46f2"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_36fee9e302436d38",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平18-22",
+      "root_device_ip": "11.10.18.111",
+      "root_device_type": "camera",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 12:08:51",
+      "recover_time": "2026-07-03 12:09:56",
+      "duration_seconds": 65,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平18-22"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈平18-22"
+      ],
+      "source_alarm_keys": [
+        "inc_2ba3d613e2bbf67c"
+      ],
+      "incident_ids": [
+        "inc_2ba3d613e2bbf67c"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_8f311b5ee99804d0",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增站大门",
+      "root_device_ip": "11.10.14.19",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 12:06:41",
+      "recover_time": "2026-07-03 12:09:24",
+      "duration_seconds": 163,
+      "duration_text": "2分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增站大门"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增站大门"
+      ],
+      "source_alarm_keys": [
+        "inc_fc56c1a015a3d48c"
+      ],
+      "incident_ids": [
+        "inc_fc56c1a015a3d48c"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_8cb7eaebde6e0838",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈八增总机关",
+      "root_device_ip": "11.10.19.108",
+      "root_device_type": "camera",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈八增交换机",
+      "start_time": "2026-07-03 12:05:36",
+      "recover_time": "2026-07-03 12:06:09",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈八增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈八增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_358a3440f66ff0b3"
+      ],
+      "incident_ids": [
+        "inc_358a3440f66ff0b3"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_42a01772baec0700",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "站内北边视频",
+      "root_device_ip": "11.10.13.197",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 11:59:06",
+      "recover_time": "2026-07-03 11:59:39",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "站内北边视频"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_站内北边视频"
+      ],
+      "source_alarm_keys": [
+        "inc_c18f10cc27068eb0"
+      ],
+      "incident_ids": [
+        "inc_c18f10cc27068eb0"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_f86b45fbecc0ac62",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午139油泥暂存点主杆",
+      "root_device_ip": "11.10.15.150",
+      "root_device_type": "camera",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 11:57:29",
+      "recover_time": "2026-07-03 11:58:02",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午139油泥暂存点主杆"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午139油泥暂存点主杆"
+      ],
+      "source_alarm_keys": [
+        "inc_8bb91098392d40ce"
+      ],
+      "incident_ids": [
+        "inc_8bb91098392d40ce"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_786e9578f507630d",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白466-5",
+      "root_device_ip": "11.10.16.122",
+      "root_device_type": "camera",
+      "area": "庆一接",
+      "level1": "庆一接中心站",
+      "level2": "庆一接",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 11:50:59",
+      "recover_time": "2026-07-03 11:52:37",
+      "duration_seconds": 98,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_9e5258d6a93f281f"
+      ],
+      "incident_ids": [
+        "inc_9e5258d6a93f281f"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_7f95fb72a0ea175f",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白466-5",
+      "root_device_ip": "11.10.16.122",
+      "root_device_type": "camera",
+      "area": "庆一接",
+      "level1": "庆一接中心站",
+      "level2": "庆一接",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 11:48:49",
+      "recover_time": "2026-07-03 11:49:22",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_c8b2b98b7defbeac"
+      ],
+      "incident_ids": [
+        "inc_c8b2b98b7defbeac"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_bb1aa4b0a3ea30b4",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白446",
+      "root_device_ip": "11.10.18.130",
+      "root_device_type": "camera",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 11:45:01",
+      "recover_time": "2026-07-03 11:46:39",
+      "duration_seconds": 98,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白446"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白446"
+      ],
+      "source_alarm_keys": [
+        "inc_35fdd6aa282146a5"
+      ],
+      "incident_ids": [
+        "inc_35fdd6aa282146a5"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_f08eb5c1472ae07e",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白466-5",
+      "root_device_ip": "11.10.16.122",
+      "root_device_type": "camera",
+      "area": "庆一接",
+      "level1": "庆一接中心站",
+      "level2": "庆一接",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 11:40:42",
+      "recover_time": "2026-07-03 11:41:47",
+      "duration_seconds": 65,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_dc5a2e0191998a05"
+      ],
+      "incident_ids": [
+        "inc_dc5a2e0191998a05"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_55a71d12bdb91f44",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "撬阀组视频",
+      "root_device_ip": "11.10.13.198",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 11:39:37",
+      "recover_time": "2026-07-03 11:40:09",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "撬阀组视频"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_撬阀组视频"
+      ],
+      "source_alarm_keys": [
+        "inc_f8b7d5c117d1cd6e"
+      ],
+      "incident_ids": [
+        "inc_f8b7d5c117d1cd6e"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_0ffb933a9e3538a8",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "关加48-2032井场",
+      "root_device_ip": "11.10.12.78",
+      "root_device_type": "rtu",
+      "area": "午一增",
+      "level1": "白271井区",
+      "level2": "午一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 11:39:04",
+      "recover_time": "2026-07-03 11:39:37",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "关加48-2032井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_关加48-2032井场"
+      ],
+      "source_alarm_keys": [
+        "inc_f911b2207292dc7a"
+      ],
+      "incident_ids": [
+        "inc_f911b2207292dc7a"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_ec9d81c7e77f5762",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白269-02井场",
+      "root_device_ip": "11.10.13.133",
+      "root_device_type": "rtu",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 11:36:54",
+      "recover_time": "2026-07-03 11:37:27",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白269-02井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白269-02井场"
+      ],
+      "source_alarm_keys": [
+        "inc_b87032175ac3c81a"
+      ],
+      "incident_ids": [
+        "inc_b87032175ac3c81a"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_5b1313487c0a55ba",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白268-05井场",
+      "root_device_ip": "11.10.13.136",
+      "root_device_type": "rtu",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 11:36:54",
+      "recover_time": "2026-07-03 11:37:27",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白268-05井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白268-05井场"
+      ],
+      "source_alarm_keys": [
+        "inc_c40bea6d72549418"
+      ],
+      "incident_ids": [
+        "inc_c40bea6d72549418"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_c12c2171895f3d10",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白529井场",
+      "root_device_ip": "11.10.12.83",
+      "root_device_type": "rtu",
+      "area": "午十一增",
+      "level1": "白271井区",
+      "level2": "午十一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 11:33:39",
+      "recover_time": "2026-07-03 11:34:11",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白529井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白529井场"
+      ],
+      "source_alarm_keys": [
+        "inc_c64b3d52991c60ca"
+      ],
+      "incident_ids": [
+        "inc_c64b3d52991c60ca"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_588c7deebaad8b0f",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "注水撬视频1",
+      "root_device_ip": "11.10.13.199",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 11:28:47",
+      "recover_time": "2026-07-03 11:29:19",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "注水撬视频1"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_注水撬视频1"
+      ],
+      "source_alarm_keys": [
+        "inc_7968fddab99b9f96"
+      ],
+      "incident_ids": [
+        "inc_7968fddab99b9f96"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_fdd85c0e0d08c896",
+      "event_type": "上级支路事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "庆二接交换机",
+      "root_device_ip": "11.10.13.1",
+      "root_device_type": "switch",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 11:07:07",
+      "recover_time": "2026-07-03 11:10:22",
+      "duration_seconds": 195,
+      "duration_text": "3分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "关48-200",
+        "站内正大门视频"
+      ],
+      "affected_count": 2,
+      "offline_count": 2,
+      "raw_alarm_count": 2,
+      "probable_cause": "同一父交换机下多设备集中异常",
+      "recommended_action": "检查支路交换机、供电及通信链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_关48-200",
+        "视频设备离线_站内正大门视频"
+      ],
+      "source_alarm_keys": [
+        "inc_543f40b909403fdf",
+        "inc_655b27ba155aeb3e"
+      ],
+      "incident_ids": [
+        "inc_543f40b909403fdf",
+        "inc_655b27ba155aeb3e"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_4347a5ca956f1cf2",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午139油泥暂存点主杆",
+      "root_device_ip": "11.10.15.150",
+      "root_device_type": "camera",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 10:55:12",
+      "recover_time": "2026-07-03 10:56:17",
+      "duration_seconds": 65,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午139油泥暂存点主杆"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午139油泥暂存点主杆"
+      ],
+      "source_alarm_keys": [
+        "inc_730d76746100c548"
+      ],
+      "incident_ids": [
+        "inc_730d76746100c548"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_b5ba7fc26ed1e854",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白平1副杆",
+      "root_device_ip": "11.10.13.43",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 10:43:16",
+      "recover_time": "2026-07-03 10:43:49",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白平1副杆"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白平1副杆"
+      ],
+      "source_alarm_keys": [
+        "inc_c2ae0f6584966a50"
+      ],
+      "incident_ids": [
+        "inc_c2ae0f6584966a50"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_04b8579470dc27d6",
+      "event_type": "单点事件",
+      "event_level": "较重",
+      "level": "较重",
+      "root_device": "庆二接交换机",
+      "root_device_ip": "11.10.13.1",
+      "root_device_type": "switch",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-07-03 10:43:16",
+      "recover_time": "2026-07-03 10:43:49",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "庆二接交换机"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "下级设备集中离线_庆二接交换机"
+      ],
+      "source_alarm_keys": [
+        "inc_10b6b29e292964a7"
+      ],
+      "incident_ids": [
+        "inc_10b6b29e292964a7"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_157d28e6ebdd6ba7",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增总机关",
+      "root_device_ip": "11.10.14.18",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 10:39:28",
+      "recover_time": "2026-07-03 16:15:36",
+      "duration_seconds": 20168,
+      "duration_text": "5小时36分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_ee87127762882330"
+      ],
+      "incident_ids": [
+        "inc_ee87127762882330"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_3df550d4b579f8d8",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈八增总机关",
+      "root_device_ip": "11.10.19.108",
+      "root_device_type": "camera",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈八增交换机",
+      "start_time": "2026-07-03 10:35:40",
+      "recover_time": "2026-07-03 10:36:13",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈八增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈八增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_28057eaf9e14aac2"
+      ],
+      "incident_ids": [
+        "inc_28057eaf9e14aac2"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_8ea10d163365c01d",
+      "event_type": "单点事件",
+      "event_level": "较重",
+      "level": "较重",
+      "root_device": "庆二接交换机",
+      "root_device_ip": "11.10.13.1",
+      "root_device_type": "switch",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-07-03 10:30:47",
+      "recover_time": "2026-07-03 10:31:20",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "庆二接交换机"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "下级设备集中离线_庆二接交换机"
+      ],
+      "source_alarm_keys": [
+        "inc_e78862d31429d9d4"
+      ],
+      "incident_ids": [
+        "inc_e78862d31429d9d4"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_8d7c4b678d5f0672",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "庆二接外输流量计",
+      "root_device_ip": "11.10.13.243",
+      "root_device_type": "rtu",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 10:30:47",
+      "recover_time": "2026-07-03 10:31:20",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "庆二接外输流量计"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_庆二接外输流量计"
+      ],
+      "source_alarm_keys": [
+        "inc_ef1ac2dd23d6923b"
+      ],
+      "incident_ids": [
+        "inc_ef1ac2dd23d6923b"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_5f3b65a117394f91",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增总机关",
+      "root_device_ip": "11.10.14.18",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 10:29:10",
+      "recover_time": "2026-07-03 10:36:13",
+      "duration_seconds": 423,
+      "duration_text": "7分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_3fcd8b9528e719e5"
+      ],
+      "incident_ids": [
+        "inc_3fcd8b9528e719e5"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_33dc7f56382439d6",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白529井场",
+      "root_device_ip": "11.10.12.83",
+      "root_device_type": "rtu",
+      "area": "午十一增",
+      "level1": "白271井区",
+      "level2": "午十一增",
+      "parent_switch": "午一增交换机",
+      "start_time": "2026-07-03 10:24:16",
+      "recover_time": "2026-07-03 10:25:21",
+      "duration_seconds": 65,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白529井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_白529井场"
+      ],
+      "source_alarm_keys": [
+        "inc_7e46aa0fa2887d78"
+      ],
+      "incident_ids": [
+        "inc_7e46aa0fa2887d78"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_d5484eba6d3fb1ef",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈八增总机关",
+      "root_device_ip": "11.10.19.108",
+      "root_device_type": "camera",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈八增交换机",
+      "start_time": "2026-07-03 10:22:06",
+      "recover_time": "2026-07-03 10:22:38",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈八增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈八增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_501872534e72176b"
+      ],
+      "incident_ids": [
+        "inc_501872534e72176b"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_30bcb2c41373f296",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白466-5",
+      "root_device_ip": "11.10.16.122",
+      "root_device_type": "camera",
+      "area": "庆一接",
+      "level1": "庆一接中心站",
+      "level2": "庆一接",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 10:19:23",
+      "recover_time": "2026-07-03 10:21:01",
+      "duration_seconds": 98,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_f78ca6c139b9d0f7"
+      ],
+      "incident_ids": [
+        "inc_f78ca6c139b9d0f7"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_5279e5411e682b2d",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "新山140-01井场",
+      "root_device_ip": "11.10.138.44",
+      "root_device_type": "rtu",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 10:17:13",
+      "recover_time": "2026-07-03 12:05:04",
+      "duration_seconds": 6471,
+      "duration_text": "1小时47分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "新山140-01井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_新山140-01井场"
+      ],
+      "source_alarm_keys": [
+        "inc_5ed5b6b0c301d475"
+      ],
+      "incident_ids": [
+        "inc_5ed5b6b0c301d475"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_4d0ce740caf3655f",
+      "event_type": "单点事件",
+      "event_level": "较重",
+      "level": "较重",
+      "root_device": "午三增交换机",
+      "root_device_ip": "11.10.15.1",
+      "root_device_type": "switch",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 10:17:13",
+      "recover_time": "2026-07-03 12:03:59",
+      "duration_seconds": 6406,
+      "duration_text": "1小时46分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午三增交换机"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "下级设备集中离线_午三增交换机"
+      ],
+      "source_alarm_keys": [
+        "inc_0dc78c4f46d346ab"
+      ],
+      "incident_ids": [
+        "inc_0dc78c4f46d346ab"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_35e971dea134d3f2",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "新山140-01",
+      "root_device_ip": "11.10.138.43",
+      "root_device_type": "camera",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 10:17:13",
+      "recover_time": "2026-07-03 12:03:59",
+      "duration_seconds": 6406,
+      "duration_text": "1小时46分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "新山140-01"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_新山140-01"
+      ],
+      "source_alarm_keys": [
+        "inc_602169ea48e281ac"
+      ],
+      "incident_ids": [
+        "inc_602169ea48e281ac"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_badfde3182c46dad",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白466-5",
+      "root_device_ip": "11.10.16.122",
+      "root_device_type": "camera",
+      "area": "庆一接",
+      "level1": "庆一接中心站",
+      "level2": "庆一接",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 10:12:52",
+      "recover_time": "2026-07-03 10:13:58",
+      "duration_seconds": 66,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_ab065f3095e1612c"
+      ],
+      "incident_ids": [
+        "inc_ab065f3095e1612c"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_912259b8e1771bc3",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白466-5",
+      "root_device_ip": "11.10.16.122",
+      "root_device_type": "camera",
+      "area": "庆一接",
+      "level1": "庆一接中心站",
+      "level2": "庆一接",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 10:08:00",
+      "recover_time": "2026-07-03 10:09:38",
+      "duration_seconds": 98,
+      "duration_text": "1分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_b40466025c84e78f"
+      ],
+      "incident_ids": [
+        "inc_b40466025c84e78f"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_9293e12a2848f4c5",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "山161-02井场",
+      "root_device_ip": "11.10.15.50",
+      "root_device_type": "rtu",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 10:03:40",
+      "recover_time": "2026-07-03 16:15:36",
+      "duration_seconds": 22316,
+      "duration_text": "6小时11分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "山161-02井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_山161-02井场"
+      ],
+      "source_alarm_keys": [
+        "inc_74a70f1e7c4e4923"
+      ],
+      "incident_ids": [
+        "inc_74a70f1e7c4e4923"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_9b68cb977095f6f5",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈八增总机关",
+      "root_device_ip": "11.10.19.108",
+      "root_device_type": "camera",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈八增交换机",
+      "start_time": "2026-07-03 10:02:03",
+      "recover_time": "2026-07-03 10:02:35",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈八增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈八增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_453b7907af965570"
+      ],
+      "incident_ids": [
+        "inc_453b7907af965570"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_632f46a9f4c545a2",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "蛟17拉油点",
+      "root_device_ip": "11.10.18.57",
+      "root_device_type": "camera",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 09:56:37",
+      "recover_time": "2026-07-03 09:57:10",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "蛟17拉油点"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_蛟17拉油点"
+      ],
+      "source_alarm_keys": [
+        "inc_442c76af8142890d"
+      ],
+      "incident_ids": [
+        "inc_442c76af8142890d"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_5377ba741913ed87",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "元450井场",
+      "root_device_ip": "11.10.13.76",
+      "root_device_type": "rtu",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 09:51:46",
+      "recover_time": "2026-07-03 09:52:18",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "元450井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_元450井场"
+      ],
+      "source_alarm_keys": [
+        "inc_7ca4af57777a4259"
+      ],
+      "incident_ids": [
+        "inc_7ca4af57777a4259"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_514bddc8bedaa0a1",
+      "event_type": "单点事件",
+      "event_level": "较重",
+      "level": "较重",
+      "root_device": "庆二接交换机",
+      "root_device_ip": "11.10.13.1",
+      "root_device_type": "switch",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-07-03 09:51:46",
+      "recover_time": "2026-07-03 09:52:18",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "庆二接交换机"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "下级设备集中离线_庆二接交换机"
+      ],
+      "source_alarm_keys": [
+        "inc_43e661ee0df55488"
+      ],
+      "incident_ids": [
+        "inc_43e661ee0df55488"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_a162d35afa71b9e3",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "白466-5",
+      "root_device_ip": "11.10.16.122",
+      "root_device_type": "camera",
+      "area": "庆一接",
+      "level1": "庆一接中心站",
+      "level2": "庆一接",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 09:37:42",
+      "recover_time": "2026-07-03 09:40:25",
+      "duration_seconds": 163,
+      "duration_text": "2分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_e76f1b79d9f7c8c4"
+      ],
+      "incident_ids": [
+        "inc_e76f1b79d9f7c8c4"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_05860bc797b0398f",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午139油泥暂存点主杆",
+      "root_device_ip": "11.10.15.150",
+      "root_device_type": "camera",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 09:37:42",
+      "recover_time": "2026-07-03 09:38:14",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午139油泥暂存点主杆"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午139油泥暂存点主杆"
+      ],
+      "source_alarm_keys": [
+        "inc_2d0d4b98412642d2"
+      ],
+      "incident_ids": [
+        "inc_2d0d4b98412642d2"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_a9f9a99cb15ce3fd",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平18-24井场",
+      "root_device_ip": "11.10.18.154",
+      "root_device_type": "rtu",
+      "area": "陈八增",
+      "level1": "庆一接中心站",
+      "level2": "陈八增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 09:33:23",
+      "recover_time": "2026-07-03 09:33:55",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平18-24井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_陈平18-24井场"
+      ],
+      "source_alarm_keys": [
+        "inc_45a53d495eb47a4b"
+      ],
+      "incident_ids": [
+        "inc_45a53d495eb47a4b"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_51a5b9655e265843",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午139油泥暂存点主杆",
+      "root_device_ip": "11.10.15.150",
+      "root_device_type": "camera",
+      "area": "午三增",
+      "level1": "白271井区",
+      "level2": "午三增",
+      "parent_switch": "午三增交换机",
+      "start_time": "2026-07-03 09:31:13",
+      "recover_time": "2026-07-03 09:31:45",
+      "duration_seconds": 32,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午139油泥暂存点主杆"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午139油泥暂存点主杆"
+      ],
+      "source_alarm_keys": [
+        "inc_d17e1054aeb24ae3"
+      ],
+      "incident_ids": [
+        "inc_d17e1054aeb24ae3"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_fee46d281262d48b",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈平18-24",
+      "root_device_ip": "11.10.18.126",
+      "root_device_type": "camera",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 09:22:33",
+      "recover_time": "2026-07-03 09:23:06",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈平18-24"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈平18-24"
+      ],
+      "source_alarm_keys": [
+        "inc_4e3fa53f72863767"
+      ],
+      "incident_ids": [
+        "inc_4e3fa53f72863767"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_ece2917303d07c5c",
+      "event_type": "上级支路事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "陈五增交换机",
+      "root_device_ip": "11.10.18.1",
+      "root_device_type": "switch",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 09:10:06",
+      "recover_time": "2026-07-03 09:10:39",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "陈五增加热炉",
+        "陈平17-21"
+      ],
+      "affected_count": 2,
+      "offline_count": 2,
+      "raw_alarm_count": 2,
+      "probable_cause": "同一父交换机下多设备集中异常",
+      "recommended_action": "检查支路交换机、供电及通信链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_陈五增加热炉",
+        "视频设备离线_陈平17-21"
+      ],
+      "source_alarm_keys": [
+        "inc_45ca041f092f5330",
+        "inc_fbf164bf661d9534"
+      ],
+      "incident_ids": [
+        "inc_45ca041f092f5330",
+        "inc_fbf164bf661d9534"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_d7ddf37971e1357b",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "午二增总机关",
+      "root_device_ip": "11.10.14.18",
+      "root_device_type": "camera",
+      "area": "午二增",
+      "level1": "白271井区",
+      "level2": "午二增",
+      "parent_switch": "午二增交换机",
+      "start_time": "2026-07-03 09:10:06",
+      "recover_time": "2026-07-03 10:27:00",
+      "duration_seconds": 4614,
+      "duration_text": "1小时16分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "午二增总机关"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_午二增总机关"
+      ],
+      "source_alarm_keys": [
+        "inc_cffa41ceb3713773"
+      ],
+      "incident_ids": [
+        "inc_cffa41ceb3713773"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_cd106834bce49ce3",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "关52-201井场",
+      "root_device_ip": "11.10.13.104",
+      "root_device_type": "rtu",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 09:10:06",
+      "recover_time": "2026-07-03 10:45:59",
+      "duration_seconds": 5753,
+      "duration_text": "1小时35分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "关52-201井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_关52-201井场"
+      ],
+      "source_alarm_keys": [
+        "inc_c8f3d2682d290991"
+      ],
+      "incident_ids": [
+        "inc_c8f3d2682d290991"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_75b619269a7b0563",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "蛟17井场",
+      "root_device_ip": "11.10.18.143",
+      "root_device_type": "rtu",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "陈五增交换机",
+      "start_time": "2026-07-03 09:10:06",
+      "recover_time": "2026-07-03 09:10:39",
+      "duration_seconds": 33,
+      "duration_text": "0分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "蛟17井场"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再核查设备供电和网络链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "数据采集链路异常_蛟17井场"
+      ],
+      "source_alarm_keys": [
+        "inc_6a4f98cfad64349e"
+      ],
+      "incident_ids": [
+        "inc_6a4f98cfad64349e"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_72b1b2d5fcd49d59",
+      "event_type": "上级支路事件",
+      "event_level": "较重",
+      "level": "较重",
+      "root_device": "庆一接交换机",
+      "root_device_ip": "11.10.16.1",
+      "root_device_type": "switch",
+      "area": "陈五增",
+      "level1": "庆一接中心站",
+      "level2": "陈五增",
+      "parent_switch": "庆一接交换机",
+      "start_time": "2026-07-03 09:10:06",
+      "recover_time": "2026-07-03 09:36:05",
+      "duration_seconds": 1559,
+      "duration_text": "25分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "白466-5",
+        "陈五增交换机"
+      ],
+      "affected_count": 2,
+      "offline_count": 2,
+      "raw_alarm_count": 3,
+      "probable_cause": "同一父交换机下多设备集中异常",
+      "recommended_action": "检查支路交换机、供电及通信链路",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "下级设备集中离线_陈五增交换机",
+        "视频设备离线_白466-5"
+      ],
+      "source_alarm_keys": [
+        "inc_3725b4f846661b3d",
+        "inc_a6abd8ccfb34c4cc",
+        "inc_c3e7341cc89252b9"
+      ],
+      "incident_ids": [
+        "inc_3725b4f846661b3d",
+        "inc_a6abd8ccfb34c4cc",
+        "inc_c3e7341cc89252b9"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_51876666cbf82781",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "关54-197",
+      "root_device_ip": "11.10.13.105",
+      "root_device_type": "camera",
+      "area": "庆二接",
+      "level1": "庆二接中心站",
+      "level2": "庆二接",
+      "parent_switch": "庆二接交换机",
+      "start_time": "2026-07-03 09:10:06",
+      "recover_time": "2026-07-03 10:45:59",
+      "duration_seconds": 5753,
+      "duration_text": "1小时35分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "关54-197"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_关54-197"
+      ],
+      "source_alarm_keys": [
+        "inc_3eee14a5a799fdcc"
+      ],
+      "incident_ids": [
+        "inc_3eee14a5a799fdcc"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_4500d640a5e98afd",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-07-03 08:24:21",
+      "recover_time": "2026-07-03 09:09:01",
+      "duration_seconds": 2680,
+      "duration_text": "44分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "已处理",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_5c946e4f5c58557b"
+      ],
+      "incident_ids": [
+        "inc_5c946e4f5c58557b"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_1fc269d90e56f711",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-07-03 08:07:20",
+      "recover_time": "2026-07-03 16:15:36",
+      "duration_seconds": 29296,
+      "duration_text": "8小时8分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_9fb29007602db312"
+      ],
+      "incident_ids": [
+        "inc_9fb29007602db312"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_3b9c43d7fcd9d056",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-07-02 17:09:24",
+      "recover_time": "",
+      "duration_seconds": 142498,
+      "duration_text": "39小时34分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_069954ddb54cbf39"
+      ],
+      "incident_ids": [
+        "inc_069954ddb54cbf39"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_918903bde4881d9e",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-07-02 15:50:18",
+      "recover_time": "",
+      "duration_seconds": 147244,
+      "duration_text": "40小时54分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_ec774dda20c82156"
+      ],
+      "incident_ids": [
+        "inc_ec774dda20c82156"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_06d1b6ff3c56a517",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-14 14:57:23",
+      "recover_time": "",
+      "duration_seconds": 1705619,
+      "duration_text": "473小时46分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_d789b67a9bb93ca5"
+      ],
+      "incident_ids": [
+        "inc_d789b67a9bb93ca5"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_ddcdb2b7f9863f95",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-12 15:14:43",
+      "recover_time": "",
+      "duration_seconds": 1877379,
+      "duration_text": "521小时29分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_9f6e51aad872dee6"
+      ],
+      "incident_ids": [
+        "inc_9f6e51aad872dee6"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_0800f8b28e881984",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-12 15:11:03",
+      "recover_time": "2026-06-12 15:13:09",
+      "duration_seconds": 126,
+      "duration_text": "2分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_4c09d74c3047b0aa"
+      ],
+      "incident_ids": [
+        "inc_4c09d74c3047b0aa"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_c16b8b064b1f5064",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-12 13:29:06",
+      "recover_time": "2026-06-12 14:35:37",
+      "duration_seconds": 3991,
+      "duration_text": "1小时6分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_8761d1f52f20d9d9"
+      ],
+      "incident_ids": [
+        "inc_8761d1f52f20d9d9"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_7367d86a0e9a1fc2",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-12 10:00:18",
+      "recover_time": "2026-06-12 10:49:07",
+      "duration_seconds": 2929,
+      "duration_text": "48分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_63d5346f09c9e55e"
+      ],
+      "incident_ids": [
+        "inc_63d5346f09c9e55e"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_42d589ef256952f8",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-12 09:53:27",
+      "recover_time": "2026-06-12 09:58:43",
+      "duration_seconds": 316,
+      "duration_text": "5分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_32051ebf6407faff"
+      ],
+      "incident_ids": [
+        "inc_32051ebf6407faff"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_97b4038905356fbe",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-12 07:57:28",
+      "recover_time": "2026-06-12 09:51:52",
+      "duration_seconds": 6864,
+      "duration_text": "1小时54分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_f47297906c06b48c"
+      ],
+      "incident_ids": [
+        "inc_f47297906c06b48c"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_2ebe59fdc5572d55",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 16:45:27",
+      "recover_time": "2026-06-12 07:50:08",
+      "duration_seconds": 54281,
+      "duration_text": "15小时4分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_41bd59f3f036a941"
+      ],
+      "incident_ids": [
+        "inc_41bd59f3f036a941"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_ebc84f08241faf0f",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 16:43:26",
+      "recover_time": "",
+      "duration_seconds": 1958456,
+      "duration_text": "544小时0分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_13580d7a5735f444"
+      ],
+      "incident_ids": [
+        "inc_13580d7a5735f444"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_4d905867f70544aa",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 16:18:42",
+      "recover_time": "",
+      "duration_seconds": 1959940,
+      "duration_text": "544小时25分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_a3cac56d4ed91931"
+      ],
+      "incident_ids": [
+        "inc_a3cac56d4ed91931"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_6e022a96e0f629c1",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 16:16:29",
+      "recover_time": "",
+      "duration_seconds": 1960073,
+      "duration_text": "544小时27分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_4bb5fdfb35014e73"
+      ],
+      "incident_ids": [
+        "inc_4bb5fdfb35014e73"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_063c576eb1636f32",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 16:14:21",
+      "recover_time": "",
+      "duration_seconds": 1960201,
+      "duration_text": "544小时30分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_8acdddab4af71c32"
+      ],
+      "incident_ids": [
+        "inc_8acdddab4af71c32"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_e108505ebf79e1a6",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 15:50:19",
+      "recover_time": "",
+      "duration_seconds": 1961643,
+      "duration_text": "544小时54分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_5eff8061e8bfe9ec"
+      ],
+      "incident_ids": [
+        "inc_5eff8061e8bfe9ec"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_a52555bf97eb820a",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 14:36:28",
+      "recover_time": "",
+      "duration_seconds": 1966074,
+      "duration_text": "546小时7分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_56183a28e7458630"
+      ],
+      "incident_ids": [
+        "inc_56183a28e7458630"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_c68e0c6c8f3de110",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 14:23:46",
+      "recover_time": "2026-06-11 14:32:53",
+      "duration_seconds": 547,
+      "duration_text": "9分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_e467346cb15a94bf"
+      ],
+      "incident_ids": [
+        "inc_e467346cb15a94bf"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_5192aa343a6e9bdb",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 10:59:07",
+      "recover_time": "2026-06-11 14:22:11",
+      "duration_seconds": 12184,
+      "duration_text": "3小时23分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_364090af1e9424f7"
+      ],
+      "incident_ids": [
+        "inc_364090af1e9424f7"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_8b320d1c911e7e2b",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-11 10:24:34",
+      "recover_time": "2026-06-11 10:41:39",
+      "duration_seconds": 1025,
+      "duration_text": "17分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_027c02e5303fe5dd"
+      ],
+      "incident_ids": [
+        "inc_027c02e5303fe5dd"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_0a9b4dd682430822",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-05 10:05:37",
+      "recover_time": "",
+      "duration_seconds": 2500725,
+      "duration_text": "694小时38分钟",
+      "status": "已忽略",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": true,
+      "ack_user": "胡翔赟",
+      "ack_time": "2026-07-03 09:11:48",
+      "handling_status": "误报",
+      "assigned_user": "",
+      "remark": "误报或不纳入治理",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_27f22ed656896e3e"
+      ],
+      "incident_ids": [
+        "inc_27f22ed656896e3e"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_695fbb73763fa1bf",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-05 09:29:17",
+      "recover_time": "2026-06-05 10:03:49",
+      "duration_seconds": 2072,
+      "duration_text": "34分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_dcb9540a808d3cbd"
+      ],
+      "incident_ids": [
+        "inc_dcb9540a808d3cbd"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_a9c8d8603bf2d91a",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-05 07:30:49",
+      "recover_time": "2026-06-05 09:27:42",
+      "duration_seconds": 7013,
+      "duration_text": "1小时56分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_d4db57e2fb45b09d"
+      ],
+      "incident_ids": [
+        "inc_d4db57e2fb45b09d"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_3bfc16193ef848fe",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-05 05:27:41",
+      "recover_time": "2026-06-05 07:17:00",
+      "duration_seconds": 6559,
+      "duration_text": "1小时49分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_bb4760c1d380a375"
+      ],
+      "incident_ids": [
+        "inc_bb4760c1d380a375"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_b73151375b3a962a",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-04 22:54:47",
+      "recover_time": "2026-06-05 03:00:12",
+      "duration_seconds": 14725,
+      "duration_text": "4小时5分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_ecb747411400df7b"
+      ],
+      "incident_ids": [
+        "inc_ecb747411400df7b"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_62f008982e697dbc",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-04 20:53:33",
+      "recover_time": "2026-06-04 21:36:52",
+      "duration_seconds": 2599,
+      "duration_text": "43分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_3d9ec5ddb3d316e1"
+      ],
+      "incident_ids": [
+        "inc_3d9ec5ddb3d316e1"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_c7f3572ec59c093f",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-04 17:27:42",
+      "recover_time": "2026-06-04 20:07:57",
+      "duration_seconds": 9615,
+      "duration_text": "2小时40分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_7c5c5a5d4ffb6dad"
+      ],
+      "incident_ids": [
+        "inc_7c5c5a5d4ffb6dad"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_12728a7df708dafe",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-04 17:20:52",
+      "recover_time": "2026-06-04 17:26:07",
+      "duration_seconds": 315,
+      "duration_text": "5分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_782ebb78fc8555f8"
+      ],
+      "incident_ids": [
+        "inc_782ebb78fc8555f8"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_1782cbc93ea03cee",
+      "event_type": "根因事件",
+      "event_level": "严重",
+      "level": "严重",
+      "root_device": "作业区交换机",
+      "root_device_ip": "11.10.11.1",
+      "root_device_type": "switch",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "",
+      "start_time": "2026-06-03 09:57:08",
+      "recover_time": "2026-06-04 17:19:17",
+      "duration_seconds": 112929,
+      "duration_text": "31小时22分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "作业区交换机"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "疑似上级交换机或主链路故障",
+      "recommended_action": "优先检查交换机电源、上联光纤及端口",
+      "acknowledged": true,
+      "ack_user": "胡翔赟",
+      "ack_time": "2026-07-03 09:14:44",
+      "handling_status": "已处理",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "根因交换机故障_作业区交换机"
+      ],
+      "source_alarm_keys": [
+        "inc_139261ea73bd95aa"
+      ],
+      "incident_ids": [
+        "inc_139261ea73bd95aa"
+      ],
+      "disabled_devices": []
+    },
+    {
+      "event_id": "evt_b17bcf863f5d34c8",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-03 09:24:51",
+      "recover_time": "2026-06-03 09:57:08",
+      "duration_seconds": 1937,
+      "duration_text": "32分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_616d1dba3e053f98"
+      ],
+      "incident_ids": [
+        "inc_616d1dba3e053f98"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    },
+    {
+      "event_id": "evt_99394174cf9eac0a",
+      "event_type": "单点事件",
+      "event_level": "一般",
+      "level": "一般",
+      "root_device": "柔远作业区调控中心值班",
+      "root_device_ip": "10.59.140.57",
+      "root_device_type": "camera",
+      "area": "作业区",
+      "level1": "作业区机关",
+      "level2": "作业区",
+      "parent_switch": "作业区交换机",
+      "start_time": "2026-06-03 09:11:10",
+      "recover_time": "2026-06-03 09:23:16",
+      "duration_seconds": 726,
+      "duration_text": "12分钟",
+      "status": "已恢复",
+      "affected_devices": [
+        "柔远作业区调控中心值班"
+      ],
+      "affected_count": 1,
+      "offline_count": 1,
+      "raw_alarm_count": 1,
+      "probable_cause": "单设备持续异常",
+      "recommended_action": "先 Ping IP，再检查摄像机供电及交换机端口",
+      "acknowledged": false,
+      "ack_user": "",
+      "ack_time": "",
+      "handling_status": "未确认",
+      "assigned_user": "",
+      "remark": "",
+      "source_alarm_ids": [
+        "视频设备离线_柔远作业区调控中心值班"
+      ],
+      "source_alarm_keys": [
+        "inc_bc5b447c7d88a52a"
+      ],
+      "incident_ids": [
+        "inc_bc5b447c7d88a52a"
+      ],
+      "disabled_devices": [
+        "柔远作业区调控中心值班"
+      ]
+    }
+  ],
+  "stats": {
+    "generate_time": "2026-07-15 09:00:53",
+    "raw_alarm_count": 3270,
+    "event_count": 111,
+    "suppressed_alarm_count": 3159,
+    "compression_rate": 96.6,
+    "root_event_count": 1,
+    "single_event_count": 106,
+    "area_event_count": 0,
+    "active_event_count": 0,
+    "recovered_event_count": 100,
+    "active_severe_event_count": 0,
+    "active_medium_event_count": 0,
+    "active_normal_event_count": 0,
+    "historical_severe_event_count": 1,
+    "serious_event_count": 1,
+    "medium_event_count": 5,
+    "normal_event_count": 105,
+    "data_quality": {
+      "duplicate_active_incident_count": 0,
+      "duplicate_source_alarm_key_count": 0,
+      "recovered_but_active_count": 0,
+      "legacy_status_count": 0,
+      "invalid_branch_event_count": 0,
+      "missing_event_id_count": 0,
+      "missing_event_start_count": 0,
+      "needs_attention": false,
+      "duplicate_active_incidents": [],
+      "duplicate_source_alarm_keys": []
+    },
+    "needs_attention": false
+  },
+  "data_quality": {
+    "duplicate_active_incident_count": 0,
+    "duplicate_source_alarm_key_count": 0,
+    "recovered_but_active_count": 0,
+    "legacy_status_count": 0,
+    "invalid_branch_event_count": 0,
+    "missing_event_id_count": 0,
+    "missing_event_start_count": 0,
+    "needs_attention": false,
+    "duplicate_active_incidents": [],
+    "duplicate_source_alarm_keys": []
+  }
+}
