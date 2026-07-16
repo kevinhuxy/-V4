@@ -1,0 +1,13 @@
+{
+    "device_check": {
+        "check_interval_seconds": 30,
+        "ping_timeout_seconds": 1.5,
+        "offline_fail_limit": 3,
+        "max_workers": 50
+    },
+    "alarm_rules": {
+        "direct_offline_threshold": 3,
+        "area_min_devices": 5,
+        "area_offline_rate": 0.8
+    }
+}

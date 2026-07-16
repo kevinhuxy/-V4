@@ -1,0 +1,10 @@
+{
+  "unit_costs": {
+    "人工工时": 0,
+    "出车次数": 0,
+    "车辆里程": 0,
+    "重复告警": 0
+  },
+  "default_conservative_factor": 0.5,
+  "formal_value_requires_confirmation": true
+}

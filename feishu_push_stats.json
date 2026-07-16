@@ -1,0 +1,15 @@
+{
+  "alarm_push_count": 0,
+  "recovery_push_count": 0,
+  "maintenance_push_count": 0,
+  "event_push_count": 0,
+  "event_recovery_push_count": 0,
+  "value_summary_push_count": 0,
+  "weekly_summary_push_count": 0,
+  "success_count": 0,
+  "failure_count": 0,
+  "dedup_skip_count": 0,
+  "short_alarm_filter_count": 0,
+  "updated_time": "",
+  "source": "办公网飞书网关统计文件或人工导入"
+}
